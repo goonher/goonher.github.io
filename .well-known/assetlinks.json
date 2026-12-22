@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.unc.grovetag",
+        "sha256_cert_fingerprints": ["375f8cabcf138b7813e7bf84dee5e5e939dced9828d6475a0b1557c8ab170e98"]
+      }
+    }]

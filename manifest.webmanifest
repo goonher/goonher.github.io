@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Grove Tag",
+  "short_name": "Grove Tag",
+  "description": "A hand swing VR tag arena. Swing your arms, climb the trees, pass the tag.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#9fe0ff",
+  "theme_color": "#ffa53d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
