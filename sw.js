@@ -1,4 +1,4 @@
-const CACHE = 'grove-tag-v3';
+const CACHE = 'grove-tag-v4';
 const CORE = [
   './',
   './index.html',

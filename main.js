@@ -1222,12 +1222,8 @@ window.addEventListener('resize', () => {
   renderer.setSize(window.innerWidth, window.innerHeight);
 });
 
-// PWA launch (Meta Horizon Store / installed app): go straight into vr
-if (window.getDigitalGoodsService !== undefined && navigator.xr && navigator.xr.isSessionSupported) {
-  navigator.xr.isSessionSupported('immersive-vr')
-    .then((ok) => { if (ok) enterVR(); })
-    .catch(() => {});
-}
+// Installed app (2D mode on Quest): the menu shows first. Press the "enter vr" button to start vr.
+// Auto entering vr at launch breaks on Quest Browser 150+, so vr starts only from the button press.
 
 const clock = new THREE.Clock();
 renderer.setAnimationLoop(() => {
