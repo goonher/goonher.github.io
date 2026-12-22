@@ -1,0 +1,17 @@
+{
+  "id": "/backrooms/",
+  "name": "thebackroomstureseeing",
+  "short_name": "Backrooms",
+  "description": "A Backrooms horror game for Meta Quest. Find the exit. Do not let it see you.",
+  "start_url": "/backrooms/",
+  "scope": "/backrooms/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0d0b06",
+  "theme_color": "#d9c46a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
